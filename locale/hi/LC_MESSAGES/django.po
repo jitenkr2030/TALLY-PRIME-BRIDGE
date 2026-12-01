@@ -1,0 +1,89 @@
+# Hindi translations for JTech Tally Bridge
+# Copyright (C) 2026 JTech
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: JTech Tally Bridge 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+# Navigation
+msgid "Home"
+msgstr "मुख्य पृष्ठ"
+
+msgid "Sync"
+msgstr "सिंक"
+
+msgid "Ledgers"
+msgstr "बही"
+
+msgid "Groups"
+msgstr "समूह"
+
+msgid "Voucher Types"
+msgstr "वाउचर प्रकार"
+
+msgid "Stock Items"
+msgstr "स्टॉक वस्तुएं"
+
+msgid "Vouchers"
+msgstr "वाउचर"
+
+msgid "Reports"
+msgstr "रिपोर्ट"
+
+msgid "Profiles"
+msgstr "प्रोफाइल"
+
+msgid "License"
+msgstr "लाइसेंस"
+
+# Common
+msgid "Activate License"
+msgstr "लाइसेंस सक्रिय करें"
+
+msgid "Start Free Trial"
+msgstr "मुफ्त परीक्षण शुरू करें"
+
+msgid "Deactivate License"
+msgstr "लाइसेंस निष्क्रिय करें"
+
+msgid "Download Excel"
+msgstr "एक्सेल डाउनलोड करें"
+
+msgid "Generate"
+msgstr "उत्पन्न करें"
+
+# Report types
+msgid "Trial Balance"
+msgstr "तलपत्र"
+
+msgid "Profit & Loss"
+msgstr "लाभ-हानि"
+
+msgid "Balance Sheet"
+msgstr "तुलना पत्र"
+
+msgid "Day Book"
+msgstr "दिनांक बही"
+
+# Tier names
+msgid "Free"
+msgstr "मुफ्त"
+
+msgid "Trial"
+msgstr "परीक्षण"
+
+msgid "Pro"
+msgstr "प्रो"
+
+msgid "Business"
+msgstr "बिज़नेस"
+
+msgid "Enterprise"
+msgstr "एंटरप्राइज़"
